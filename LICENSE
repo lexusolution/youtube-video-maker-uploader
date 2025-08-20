@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2025 YouTube Video Maker & Multi-Channel Uploader
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===================================================================
+IMPORTANT DISCLAIMER
+===================================================================
+
+This software is designed to work with YouTube's API and services. Users are 
+responsible for:
+
+1. Obtaining their own Google API credentials
+2. Complying with YouTube's Terms of Service
+3. Respecting YouTube's API quotas and rate limits
+4. Ensuring content uploaded complies with YouTube's Community Guidelines
+5. Managing their own authentication and security
+
+The authors of this software are not responsible for:
+- Any violations of YouTube's Terms of Service by users
+- API quota overages or account suspensions
+- Content policy violations
+- Misuse of the authentication system
+- Data loss or security breaches
+
+USE AT YOUR OWN RISK. This software is provided for educational and 
+automation purposes only.

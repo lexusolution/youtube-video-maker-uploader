@@ -1,0 +1,214 @@
+# YouTube Video Maker & Multi-Channel Uploader - Git Ignore File
+# =================================================================
+# This file tells Git which files to NOT upload to GitHub
+# IMPORTANT: These files contain sensitive information and should never be shared
+
+# =================
+# SENSITIVE FILES - NEVER COMMIT THESE
+# =================
+
+# Google API Credentials - Contains your private API keys
+client_secrets.json
+*.json
+
+# Authentication tokens - Contains login credentials for each channel
+credentials/
+*.pickle
+token*.pickle
+youtube_token_*.pickle
+
+# Personal configuration files
+channels.json
+upload_config.json
+*_config.json
+
+# Upload tracking logs (may contain personal data)
+upload_log.json
+*.log
+
+# =================
+# WORKING DIRECTORIES
+# =================
+
+# Video files - Usually too large for GitHub
+upload/
+finished/
+thumbnails/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.webm
+
+# Generated files
+youtube_categories.json
+my_youtube_channels.json
+youtube_categories_summary.txt
+my_youtube_channels_summary.txt
+
+# =================
+# PYTHON SPECIFIC
+# =================
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =================
+# IDE SPECIFIC
+# =================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# =================
+# OPERATING SYSTEM
+# =================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.nfs*
+
+# =================
+# TEMPORARY FILES
+# =================
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+#*#
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# =================
+# EXAMPLE FILES TO KEEP
+# =================
+
+# We want to keep example files but not real configurations
+!*_example.json
+!example_*.json
+!sample_*.json
+!README.md
+!LICENSE
+!requirements.txt
+!.gitignore
